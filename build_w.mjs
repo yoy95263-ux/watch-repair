@@ -17,6 +17,7 @@ const CTA = `<div class="cta"><strong>錶有狀況？</strong><br>黑儀時計 �
 <br><a href="tel:${BIZ.phone}">${BIZ.phone}</a>　全台可寄件，海外批量另洽</div>`;
 const HEAD=(t,d)=>`<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google-site-verification" content="X5I6eUBotiTbstB0jmrZ_wcVHfk144DX12z3VJjqg8w">
 <title>${esc(t)}</title><meta name="description" content="${esc(d).slice(0,150)}">
 <style>body{max-width:760px;margin:0 auto;padding:24px;font:16px/1.8 system-ui,"Noto Sans TC",sans-serif;color:#1a1a1a}
 h1{font-size:1.55em;line-height:1.35}h2{font-size:1.12em;margin-top:1.8em;border-left:4px solid #8a6d3b;padding-left:.6em}
@@ -41,4 +42,5 @@ const BASE="https://yoy95263-ux.github.io/watch-repair";
 fs.writeFileSync(SITE+"/sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${BASE}/</loc></url>`+posts.map(p=>`<url><loc>${BASE}/p/${p.slug}/</loc></url>`).join("")+`</urlset>`);
 fs.writeFileSync(SITE+"/robots.txt","User-agent: *\nAllow: /\nSitemap: "+BASE+"/sitemap.xml\n");
 console.log("pages",posts.length);
+
 
